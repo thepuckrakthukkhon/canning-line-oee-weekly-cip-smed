@@ -1,0 +1,6 @@
+step_seq,station,activity_description,start_time,end_time,duration_min,category_Auto_Manual_Wait,smed_class_Internal_External,operators_count,notes
+1,Filler,Stage hoses/brushes/foam equipment before stop,09:30,09:40,10,Manual,External,1,SMED Quick Win target
+2,Filler,Install CIP flush plates & engage proximity interlocks,09:47,10:02,15,Manual,Internal,2,Verify sensor confirmation
+3,Filler,Idle wait prior to Auto CIP initiation,10:02,10:12,10,Wait,Internal,0,Eliminate via queue sync
+4,Filler,Automated 4-Step CIP cycle (RO/Caustic/Hot/Cold),10:12,10:55,43,Auto,Internal,0,System controlled
+5,Filler,Manual COP scrubbing & QA rework cycle,10:55,12:21,86,Manual,Internal,2,Primary bottleneck (low water pressure)

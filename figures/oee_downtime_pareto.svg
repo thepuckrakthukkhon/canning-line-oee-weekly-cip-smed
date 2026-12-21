@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 250" width="820" height="250" role="img" aria-label="Top 5 Planned and External Downtime Pareto">
+  <defs>
+    <style>
+      .title { font: 700 14.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0f172a; }
+      .sub { font: 400 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #475569; }
+      .lbl { font: 500 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #1e293b; }
+      .lbl-hi { font: 700 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #dc2626; }
+      .val { font: 600 11.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #334155; }
+      .val-hi { font: 700 11.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #dc2626; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="818" height="248" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="24" y="28" class="title">Top 5 Planned &amp; External Downtime Drivers (192-Hour LineView Log)</text>
+  <text x="24" y="46" class="sub">Total Recorded Loss: 79h 13m (Planned &amp; External = 40.6%) · Line Speed = 2,000 cans/min</text>
+
+  <!-- Bars: left=210, maxW=430 for 460 min -->
+  <!-- 1: 444.9 => 415.9 -->
+  <text x="24" y="84" class="lbl">1. Flavor Change (Type A)</text>
+  <rect x="210" y="68" width="416" height="22" rx="5" fill="#94a3b8"/>
+  <text x="634" y="83" class="val">444.9 min (4.24%)</text>
+
+  <!-- 2: 280.4 => 262.1 -->
+  <text x="24" y="116" class="lbl">2. Flavor Change (Type B)</text>
+  <rect x="210" y="100" width="262" height="22" rx="5" fill="#94a3b8"/>
+  <text x="480" y="115" class="val">280.4 min (2.67%)</text>
+
+  <!-- 3: 274.9 => 257.0 (HIGHLIGHT) -->
+  <text x="24" y="148" class="lbl-hi">3. Weekly CIP (Target) ★</text>
+  <rect x="210" y="132" width="257" height="22" rx="5" fill="#dc2626"/>
+  <text x="475" y="147" class="val-hi">274.9 min (2.62%) ← Primary Focus</text>
+
+  <!-- 4: 163.0 => 152.4 -->
+  <text x="24" y="180" class="lbl">4. CIL (Lid Dust Wipe)</text>
+  <rect x="210" y="164" width="152" height="22" rx="5" fill="#cbd5e1"/>
+  <text x="370" y="179" class="val">163.0 min (1.56%)</text>
+
+  <!-- 5: 150.7 => 140.9 -->
+  <text x="24" y="212" class="lbl">5. Format Changeover</text>
+  <rect x="210" y="196" width="141" height="22" rx="5" fill="#cbd5e1"/>
+  <text x="359" y="211" class="val">150.7 min (1.44%)</text>
+
+  <text x="24" y="236" class="sub">Impact Benchmark: Saving 30 min of Weekly CIP recovers +60,000 cans/cycle (= 66× normal 6-hr shift reject volume).</text>
+</svg>

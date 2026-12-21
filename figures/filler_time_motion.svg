@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 225" width="820" height="225" role="img" aria-label="Filler Critical Path Time-Motion Breakdown">
+  <defs>
+    <marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+    <style>
+      .title { font: 700 14.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0f172a; }
+      .sub { font: 400 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #475569; }
+      .bar-txt { font: 700 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #ffffff; }
+      .leg { font: 500 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #334155; }
+      .node { font: 600 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0f172a; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="818" height="223" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="24" y="28" class="title">Filler Critical-Path Time-Motion Breakdown (154 min of 306 min Total Weekly CIP)</text>
+  <text x="24" y="46" class="sub">73.4% of Filler sanitation time is consumed by Manual COP scrubbing/rework (55.8%) and Transition/QA Waiting (17.5%)</text>
+
+  <!-- Stacked Bar: total width = 772 (x=24..796) -->
+  <!-- Auto 26.6% = 205.4px | Manual 55.8% = 430.8px | Wait 17.6% = 135.8px -->
+  <rect x="24" y="62" width="205.4" height="36" rx="6" fill="#2563eb"/>
+  <rect x="229.4" y="62" width="430.8" height="36" fill="#dc2626"/>
+  <rect x="660.2" y="62" width="135.8" height="36" rx="6" fill="#d97706"/>
+  <!-- Square inner seams -->
+  <rect x="223" y="62" width="12" height="36" fill="#2563eb"/>
+  <rect x="655" y="62" width="12" height="36" fill="#dc2626"/>
+
+  <text x="126" y="84" text-anchor="middle" class="bar-txt">Auto CIP · 26.6% (~41m)</text>
+  <text x="444" y="84" text-anchor="middle" class="bar-txt">Manual COP Scrubbing &amp; Rework · 55.8% (86 min)</text>
+  <text x="728" y="84" text-anchor="middle" class="bar-txt">Wait · 17.5% (27m)</text>
+
+  <!-- Domino Chain Section -->
+  <text x="24" y="128" class="leg" font-weight="700" fill="#0f172a">Root-Cause Domino Chain Identified On-Site:</text>
+
+  <rect x="24" y="142" width="175" height="58" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="111" y="166" text-anchor="middle" class="node" fill="#b91c1c">Low COP / Hose</text>
+  <text x="111" y="183" text-anchor="middle" class="node" fill="#b91c1c">Water Pressure</text>
+
+  <line x1="199" y1="171" x2="221" y2="171" stroke="#64748b" stroke-width="1.6" marker-end="url(#arr2)"/>
+
+  <rect x="227" y="142" width="175" height="58" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4"/>
+  <text x="314" y="166" text-anchor="middle" class="node">Sticky Sugar Film →</text>
+  <text x="314" y="183" text-anchor="middle" class="node">Heavy Manual Scrub</text>
+
+  <line x1="402" y1="171" x2="424" y2="171" stroke="#64748b" stroke-width="1.6" marker-end="url(#arr2)"/>
+
+  <rect x="430" y="142" width="170" height="58" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4"/>
+  <text x="515" y="166" text-anchor="middle" class="node">2× QA Rework &amp;</text>
+  <text x="515" y="183" text-anchor="middle" class="node">10-min Auto Gap</text>
+
+  <line x1="600" y1="171" x2="622" y2="171" stroke="#64748b" stroke-width="1.6" marker-end="url(#arr2)"/>
+
+  <rect x="628" y="142" width="168" height="58" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+  <text x="712" y="166" text-anchor="middle" class="node" fill="#b45309">Extra Auto Re-Rinse</text>
+  <text x="712" y="183" text-anchor="middle" class="node" fill="#b45309">&amp; CO₂ Drain Loss</text>
+</svg>

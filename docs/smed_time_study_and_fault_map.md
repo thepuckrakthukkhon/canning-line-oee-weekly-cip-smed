@@ -1,4 +1,12 @@
-# Detailed Technical Notes: OEE Analysis, 6-Station Fault Map & Weekly CIP SMED Study
+# DOC-CIP-001: OEE Analysis, 6-Station Fault Map & Weekly CIP SMED Reference
+
+| Field | Detail |
+| :--- | :--- |
+| **Document ID** | `DOC-CIP-001` |
+| **Document Type** | Technical Documentation & Analytical Reference |
+| **Version / Status** | `v1.0` — Anonymized Portfolio Edition |
+| **Author** | Bannawit Sanngern |
+| **Companion SOP** | [`SOP-CIP-001` Step-by-Step SMED Audit Procedure](../procedures/SOP-CIP-001_Weekly_CIP_Time_Motion_and_SMED_Audit.md) |
 
 **System Under Study:** High-Speed Beverage Canning Line (2,000 cans/min rated speed, ~12°C cold-fill, 164 filling valves)  
 **Study Window:** 192 continuous hours of automated OEE telemetry (8 days) + Live 306-minute Weekly CIP Time-Motion Study

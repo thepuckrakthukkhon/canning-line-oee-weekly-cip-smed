@@ -5,7 +5,17 @@
 ![Tooling](https://img.shields.io/badge/Python-Matplotlib%20Decision%20Matrix-7c3aed?style=flat-square)
 ![Impact](https://img.shields.io/badge/Projected%20Saving-35--45%20min%2Fcycle%20(%2B70k--90k%20cans%2Fwk)-047857?style=flat-square)
 
-> **Engineering Portfolio Case Study** — OEE downtime analysis, end-to-end 6-station fault mapping, SMED time-motion study, and Python decision-matrix modeling conducted during a Production Engineering Short Internship on a **High-Speed Beverage Canning Line (2,000 cans/min, 164-valve cold filler)**.
+> **Engineering Documentation & Standard Operating Procedure (SOP)** — OEE downtime analysis, end-to-end 6-station fault mapping, standardized SMED time-motion audit procedure, and Python decision-matrix tooling developed during a Production Engineering Short Internship on a **High-Speed Beverage Canning Line (2,000 cans/min, 164-valve cold filler)**.
+
+### Documentation & Procedure Index
+
+| Doc ID | Category | File | Purpose |
+| :--- | :--- | :--- | :--- |
+| `README` | **Documentation** | [`README.md`](./README.md) | Executive overview, OEE Pareto, time-motion & SMED roadmap |
+| `DOC-CIP-001` | **Documentation** | [`docs/smed_time_study_and_fault_map.md`](./docs/smed_time_study_and_fault_map.md) | 192-hr OEE breakdown, CIP matrix logic & 6-station fault map |
+| `SOP-CIP-001` | **Procedure (SOP)** | [`procedures/SOP-CIP-001_Weekly_CIP_Time_Motion_and_SMED_Audit.md`](./procedures/SOP-CIP-001_Weekly_CIP_Time_Motion_and_SMED_Audit.md) | Step-by-step Weekly CIP audit, anomaly checklist & SMED scoring SOP |
+| `TPL-CIP` | **Records / Forms** | [`templates/cip_time_study_log.csv`](./templates/cip_time_study_log.csv) | Stopwatch log sheet (`Auto` / `Manual` / `Wait` + SMED tags) |
+| `SCR-CIP` | **Analysis Tool** | [`scripts/impact_effort_matrix.py`](./scripts/impact_effort_matrix.py) | Reproducible Python/Matplotlib 4-quadrant decision matrix |
 
 ---
 
@@ -99,17 +109,19 @@ To align management on realistic, zero-headcount actions, I evaluated 8 candidat
 
 ```text
 canning-line-oee-weekly-cip-smed/
-├── README.md                                 # Executive case study, charts & SMED roadmap
+├── README.md                                                     # Executive documentation, charts & SMED roadmap
 ├── docs/
-│   └── smed_time_study_and_fault_map.md      # Detailed OEE, fault map & CIP protocol notes
+│   └── smed_time_study_and_fault_map.md                          # DOC-CIP-001: OEE, fault map & CIP protocol notes
+├── procedures/
+│   └── SOP-CIP-001_Weekly_CIP_Time_Motion_and_SMED_Audit.md      # SOP-CIP-001: Step-by-step SMED & CIP audit SOP
 ├── scripts/
-│   └── impact_effort_matrix.py               # Reproducible Matplotlib 4-quadrant chart tool
+│   └── impact_effort_matrix.py                                   # Reproducible Matplotlib 4-quadrant chart tool
 ├── templates/
-│   └── cip_time_study_log.csv                # SMED stopwatch & Auto/Manual/Wait log template
+│   └── cip_time_study_log.csv                                    # SMED stopwatch & Auto/Manual/Wait log template
 ├── figures/
-│   ├── oee_downtime_pareto.svg               # 192-hr Top 5 planned downtime chart
-│   ├── filler_time_motion.svg                # 154-min Filler breakdown & domino chain
-│   └── impact_effort_matrix.svg              # 4-quadrant prioritization chart (A–H)
+│   ├── oee_downtime_pareto.svg                                   # 192-hr Top 5 planned downtime chart
+│   ├── filler_time_motion.svg                                    # 154-min Filler breakdown & domino chain
+│   └── impact_effort_matrix.svg                                  # 4-quadrant prioritization chart (A–H)
 └── LICENSE
 ```
 
